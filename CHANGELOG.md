@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.7.25](https://github.com/cccteam/httpio/compare/v0.7.24...v0.7.25) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** bump Go to 1.27.5 and golang.org/x/net to v0.64.0 ([#171](https://github.com/cccteam/httpio/issues/171)) ([af2ff3d](https://github.com/cccteam/httpio/commit/af2ff3dfce88b95cf58c86b2405ed2f28b4a2f10)), closes [#170](https://github.com/cccteam/httpio/issues/170)
+
+
+### Code Upgrade
+
+* **deps:** bump github.com/cccteam/logger ([#169](https://github.com/cccteam/httpio/issues/169)) ([99a84e3](https://github.com/cccteam/httpio/commit/99a84e32efb0a9c3b5e1ae4f845f4cb1db70f085))
+
 ## [0.7.24](https://github.com/cccteam/httpio/compare/v0.7.23...v0.7.24) (2026-11-13)
 
 
