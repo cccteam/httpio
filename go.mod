@@ -3,14 +3,14 @@ module github.com/cccteam/httpio
 go 1.27.5
 
 require (
-	github.com/cccteam/ccc v0.3.7
-	github.com/cccteam/logger v0.1.32
+	github.com/cccteam/ccc v0.4.0
+	github.com/cccteam/logger v0.1.33
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/go-playground/errors/v5 v5.4.0
 	github.com/gofrs/uuid v4.4.0+incompatible
 	github.com/google/go-cmp v0.7.0
 	go.uber.org/mock v0.6.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 )
 
 require (
